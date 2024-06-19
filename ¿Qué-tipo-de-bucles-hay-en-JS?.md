@@ -1,4 +1,3 @@
-<a name="top"></a>
 ## Contenido
 * [Bucle For](#For)
 * [Bucle While](#While)
