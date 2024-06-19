@@ -49,6 +49,7 @@ console.log(numbers) // [2, 4, 6, 8, 10]
  
 <a name="forin"></a>
 ### Bucle for...in
+![](https://github.com/Gisela8/M4C8/blob/main/Images/1.2%20for%20in.png)
  
 
 
