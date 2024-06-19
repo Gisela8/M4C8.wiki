@@ -40,8 +40,7 @@ console.log(numbers) // [2, 4, 6, 8, 10]
  
 <a name="dowhile"></a>
 ### Bucle do...while
- 
-![](https://github.com/Gisela8/M4C8/blob/main/Images/1.1.do%20Whileloop.jfif)
+
  
 
 
