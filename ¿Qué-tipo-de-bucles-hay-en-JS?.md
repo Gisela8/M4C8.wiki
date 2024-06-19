@@ -1,6 +1,4 @@
 <a name="top"></a>
-# ¿Qué tipo de bucles hay en JS?
- 
 ## Contenido
 * [Bucle For](#For)
 * [Bucle While](#While)
