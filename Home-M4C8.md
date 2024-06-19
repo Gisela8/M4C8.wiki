@@ -1,4 +1,4 @@
-# ¿Qué tipo de bucles hay en JS?
+#[¿Qué tipo de bucles hay en JS?](#¿Qué tipo de bucles hay en JS?)
 
 # ¿Cuáles son las diferencias entre const, let y var?
 
