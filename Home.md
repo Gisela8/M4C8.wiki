@@ -4,7 +4,7 @@
 
 ##  [1. ¿Qué tipo de bucles hay en JS?](https://github.com/Gisela8/M4C8/wiki/1.-%C2%BFQu%C3%A9-tipo-de-bucles-hay-en-JS%3F)
 
-## [2. ¿Cuáles son las diferencias entre const, let y var?](https://github.com/Gisela8/M4C8/wiki/%C2%BFCu%C3%A1les-son-las-diferencias-entre-const,-let-y-var%3F)
+## [2. ¿Cuáles son las diferencias entre const, let y var?](https://github.com/Gisela8/M4C8/wiki/2.--%C2%BFCu%C3%A1les-son-las-diferencias-entre-const,-let-y-var%3F)
 
 ## [3. ¿Qué es una función de flecha](https://github.com/Gisela8/M4C8/wiki/3.-%C2%BFQu%C3%A9-es-una-funci%C3%B3n-de-flecha%3F)
 
