@@ -14,6 +14,6 @@
 
 ## [6. ¿Qué es la programación orientada a objetos?](https://github.com/Gisela8/M4C8/wiki/6.-%C2%BFQu%C3%A9-es-la-programaci%C3%B3n-orientada-a-objetos%3F)
 
-## [7. ¿Qué es una promesa en JS?]()
+## [7. ¿Qué es una promesa en JS?](https://github.com/Gisela8/M4C8/wiki/7.-%C2%BFQu%C3%A9-es-una-promesa-en-JS%3F)
 
 ## [8. ¿Qué hacen async y await por nosotros?]()
