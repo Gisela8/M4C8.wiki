@@ -2,18 +2,18 @@
 # M4C8
 
 
-##  [¿Qué tipo de bucles hay en JS?](https://github.com/Gisela8/M4C8/wiki/1.-%C2%BFQu%C3%A9-tipo-de-bucles-hay-en-JS%3F)
+##  [1. ¿Qué tipo de bucles hay en JS?](https://github.com/Gisela8/M4C8/wiki/1.-%C2%BFQu%C3%A9-tipo-de-bucles-hay-en-JS%3F)
 
-## [¿Cuáles son las diferencias entre const, let y var?](https://github.com/Gisela8/M4C8/wiki/%C2%BFCu%C3%A1les-son-las-diferencias-entre-const,-let-y-var%3F)
+## [2. ¿Cuáles son las diferencias entre const, let y var?](https://github.com/Gisela8/M4C8/wiki/%C2%BFCu%C3%A1les-son-las-diferencias-entre-const,-let-y-var%3F)
 
-## [¿Qué es una función de flecha](https://github.com/Gisela8/M4C8/wiki/3.-%C2%BFQu%C3%A9-es-una-funci%C3%B3n-de-flecha%3F)
+## [3. ¿Qué es una función de flecha](https://github.com/Gisela8/M4C8/wiki/3.-%C2%BFQu%C3%A9-es-una-funci%C3%B3n-de-flecha%3F)
 
-## [¿Qué es la deconstrucción de variables?]()
+## [4. ¿Qué es la deconstrucción de variables?]()
 
-## [¿Qué hace el operador de extensión en JS?]()
+## [5. ¿Qué hace el operador de extensión en JS?]()
 
-## [¿Qué es la programación orientada a objetos?]()
+## [6. ¿Qué es la programación orientada a objetos?]()
 
-## [¿Qué es una promesa en JS?]()
+## [7. ¿Qué es una promesa en JS?]()
 
-## [¿Qué hacen async y await por nosotros?]()
+## [8. ¿Qué hacen async y await por nosotros?]()
