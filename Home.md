@@ -8,7 +8,7 @@
 
 ## [3. ¿Qué es una función de flecha](https://github.com/Gisela8/M4C8/wiki/3.-%C2%BFQu%C3%A9-es-una-funci%C3%B3n-de-flecha%3F)
 
-## [4. ¿Qué es la deconstrucción de variables?]()
+## [4. ¿Qué es la deconstrucción de variables?](https://github.com/Gisela8/M4C8/wiki/3.-%C2%BFQu%C3%A9-es-una-funci%C3%B3n-de-flecha%3F)
 
 ## [5. ¿Qué hace el operador de extensión en JS?]()
 
