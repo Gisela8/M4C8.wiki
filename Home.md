@@ -12,7 +12,7 @@
 
 ## [5. ¿Qué hace el operador de extensión en JS?](https://github.com/Gisela8/M4C8/wiki/5.-%C2%BFQu%C3%A9-hace-el-operador-de-extensi%C3%B3n-en-JS%3F)
 
-## [6. ¿Qué es la programación orientada a objetos?]()
+## [6. ¿Qué es la programación orientada a objetos?](https://github.com/Gisela8/M4C8/wiki/6.-%C2%BFQu%C3%A9-es-la-programaci%C3%B3n-orientada-a-objetos%3F)
 
 ## [7. ¿Qué es una promesa en JS?]()
 
